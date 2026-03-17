@@ -1,0 +1,297 @@
+<!-- ========================================= -->
+<!-- SAMPLE 1: BUDDHA AIR (AIRLINE-SPECIFIC) -->
+<!-- ========================================= -->
+<article class="ticket" data-airline="buddha" data-airline-code="U4" data-airline-name="Buddha Air">
+  <header class="ticket-header">
+    <div class="agency-logo-wrap">
+      <!-- AGENCY-SPECIFIC: replace with actual Roaming Nepal logo URL -->
+      <img
+        class="agency-logo"
+        src="https://via.placeholder.com/140x48?text=Roaming+Nepal+Logo"
+        alt="Roaming Nepal Logo"
+        data-agency-logo-url="{{agency_logo_url}}"
+      />
+      <div class="agency-name">Roaming Nepal</div>
+    </div>
+    <div class="airline-logo-wrap">
+      <!-- AIRLINE-SPECIFIC: replace with actual Buddha Air logo URL -->
+      <img
+        class="airline-logo"
+        src="https://via.placeholder.com/140x48/006fb8/ffffff?text=Buddha+Air"
+        alt="Buddha Air Logo"
+        data-airline-logo-url="{{airline_logo_url}}"
+      />
+    </div>
+  </header>
+
+  <!-- AIRLINE-SPECIFIC: customizable promotional banner -->
+  <div class="promo-banner" data-banner-text="{{airline_banner_text}}">
+    Kathmandu to Pokhara | 9 Daily Flights | On-time Performance You Can Trust
+  </div>
+
+  <section class="section">
+    <h3 class="section-title">Passenger Information</h3>
+    <table>
+      <thead>
+        <tr>
+          <th>Passenger Name</th>
+          <th>PNR No</th>
+          <th>Type</th>
+          <th>Ticket Number</th>
+          <th>Nationality</th>
+          <th>Refundable</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Ramesh Shrestha</td>
+          <td>BDH7Q2</td>
+          <td>Adult</td>
+          <td>672-2457810021</td>
+          <td>Nepali</td>
+          <td>Yes (As per fare rules)</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="section">
+    <h3 class="section-title">Flight Details</h3>
+    <table>
+      <thead>
+        <tr>
+          <th>Flight No</th>
+          <th>Flight Date</th>
+          <th>Departure Time</th>
+          <th>From</th>
+          <th>To</th>
+          <th>Status</th>
+          <th>Class</th>
+          <th>Free Baggage</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>U4-601</td>
+          <td>20 Apr 2026</td>
+          <td>08:25 AM</td>
+          <td>KTM</td>
+          <td>PKR</td>
+          <td>Confirmed</td>
+          <td>Economy (Y)</td>
+          <td>20 KG</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="section">
+    <h3 class="section-title">Booking Information</h3>
+    <div class="meta-grid">
+      <div class="meta-item">
+        <strong>Issue Date</strong>
+        17 Mar 2026
+      </div>
+      <div class="meta-item">
+        <strong>Issue From</strong>
+        Roaming Nepal Travel Agency
+      </div>
+      <div class="meta-item">
+        <strong>Issue By</strong>
+        RN-KTM-045
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <h3 class="section-title">Contact Information</h3>
+    <!-- AIRLINE-SPECIFIC: can replace numbers per airline -->
+    <div class="contact-box" data-airline-contact="{{airline_contact_numbers}}">
+      <p><strong>Reservations:</strong> +977-1-5970900</p>
+      <p><strong>Airport Desk:</strong> +977-9801203456</p>
+      <p><strong>Emergency:</strong> +977-9851077777</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <h3 class="section-title">Fare Information</h3>
+    <div class="fare-row">
+      <div class="fare-label">TOTAL AIRFARE (NPR)</div>
+      <div class="fare-value">NPR 6,850.00</div>
+    </div>
+  </section>
+
+  <section class="section">
+    <h3 class="section-title">Additional Information</h3>
+    <div class="notes">
+      <p><strong>Arrival Requirement:</strong> Please report at airport at least 1 hour before departure.</p>
+      <p><strong>ID Requirement:</strong> Valid photo ID card is mandatory during check-in and boarding.</p>
+      <p><strong>Terms (English):</strong> Ticket is non-transferable. Schedule may change due to weather/operational reasons.</p>
+      <p><strong>नियम तथा सर्तहरू (नेपाली):</strong> टिकट हस्तान्तरण गर्न मिल्दैन। मौसम वा सञ्चालन कारणले उडान तालिका परिवर्तन हुन सक्छ।</p>
+      <p><strong>Complaint Email:</strong> support@roamingnepal.com</p>
+      <p><strong>Special Notes:</strong> Royal Club eligible: Yes | VAT/TAX Invoice: Available on request.</p>
+    </div>
+  </section>
+
+  <footer class="ticket-footer">
+    <div>
+      <strong>Call Centre:</strong> +977-1-4567890, +977-9851112233<br />
+      <span class="muted">Agency support hours: 06:00 AM - 09:00 PM (NPT)</span>
+    </div>
+    <div class="qr-placeholder" data-qr-url="{{qr_code_url}}">
+      QR CODE
+    </div>
+    <div class="website-ref">
+      www.roamingnepal.com
+    </div>
+  </footer>
+</article>
+
+<!-- ======================================= -->
+<!-- SAMPLE 2: YETI AIRLINES (AIRLINE-SPECIFIC) -->
+<!-- ======================================= -->
+<article class="ticket" data-airline="yeti" data-airline-code="YT" data-airline-name="Yeti Airlines">
+  <header class="ticket-header">
+    <div class="agency-logo-wrap">
+      <!-- AGENCY-SPECIFIC: replace with actual Roaming Nepal logo URL -->
+      <img
+        class="agency-logo"
+        src="https://via.placeholder.com/140x48?text=Roaming+Nepal+Logo"
+        alt="Roaming Nepal Logo"
+        data-agency-logo-url="{{agency_logo_url}}"
+      />
+      <div class="agency-name">Roaming Nepal</div>
+    </div>
+    <div class="airline-logo-wrap">
+      <!-- AIRLINE-SPECIFIC: replace with actual Yeti Airlines logo URL -->
+      <img
+        class="airline-logo"
+        src="https://via.placeholder.com/140x48/008749/ffffff?text=Yeti+Airlines"
+        alt="Yeti Airlines Logo"
+        data-airline-logo-url="{{airline_logo_url}}"
+      />
+    </div>
+  </header>
+
+  <!-- AIRLINE-SPECIFIC: customizable promotional banner -->
+  <div class="promo-banner" data-banner-text="{{airline_banner_text}}">
+    Kathmandu to Bhairahawa | Daily Service | Smart Travel with Yeti
+  </div>
+
+  <section class="section">
+    <h3 class="section-title">Passenger Information</h3>
+    <table>
+      <thead>
+        <tr>
+          <th>Passenger Name</th>
+          <th>PNR No</th>
+          <th>Type</th>
+          <th>Ticket Number</th>
+          <th>Nationality</th>
+          <th>Refundable</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Sita Gurung</td>
+          <td>YTI9M8</td>
+          <td>Adult</td>
+          <td>589-9823401123</td>
+          <td>Nepali</td>
+          <td>Partially (Fare dependent)</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="section">
+    <h3 class="section-title">Flight Details</h3>
+    <table>
+      <thead>
+        <tr>
+          <th>Flight No</th>
+          <th>Flight Date</th>
+          <th>Departure Time</th>
+          <th>From</th>
+          <th>To</th>
+          <th>Status</th>
+          <th>Class</th>
+          <th>Free Baggage</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>YT-553</td>
+          <td>22 Apr 2026</td>
+          <td>03:40 PM</td>
+          <td>KTM</td>
+          <td>BWA</td>
+          <td>Confirmed</td>
+          <td>Economy (M)</td>
+          <td>20 KG</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="section">
+    <h3 class="section-title">Booking Information</h3>
+    <div class="meta-grid">
+      <div class="meta-item">
+        <strong>Issue Date</strong>
+        17 Mar 2026
+      </div>
+      <div class="meta-item">
+        <strong>Issue From</strong>
+        Roaming Nepal Travel Agency
+      </div>
+      <div class="meta-item">
+        <strong>Issue By</strong>
+        RN-KTM-045
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <h3 class="section-title">Contact Information</h3>
+    <!-- AIRLINE-SPECIFIC: can replace numbers per airline -->
+    <div class="contact-box" data-airline-contact="{{airline_contact_numbers}}">
+      <p><strong>Reservations:</strong> +977-1-4004000</p>
+      <p><strong>Airport Desk:</strong> +977-9802233445</p>
+      <p><strong>Emergency:</strong> +977-9851066666</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <h3 class="section-title">Fare Information</h3>
+    <div class="fare-row">
+      <div class="fare-label">TOTAL AIRFARE (NPR)</div>
+      <div class="fare-value">NPR 8,250.00</div>
+    </div>
+  </section>
+
+  <section class="section">
+    <h3 class="section-title">Additional Information</h3>
+    <div class="notes">
+      <p><strong>Arrival Requirement:</strong> Please report at airport at least 1 hour before departure.</p>
+      <p><strong>ID Requirement:</strong> Valid photo ID card is mandatory during check-in and boarding.</p>
+      <p><strong>Terms (English):</strong> Ticket revalidation/reissue may incur charges. Kindly verify terminal and timing before departure.</p>
+      <p><strong>नियम तथा सर्तहरू (नेपाली):</strong> टिकट पुनः जारी वा मिति परिवर्तन गर्दा अतिरिक्त शुल्क लाग्न सक्छ। प्रस्थान समय पहिले नै सुनिश्चित गर्नुहोस्।</p>
+      <p><strong>Complaint Email:</strong> support@roamingnepal.com</p>
+      <p><strong>Special Notes:</strong> Royal Club eligible: No | VAT/TAX Invoice: Requested separately.</p>
+    </div>
+  </section>
+
+  <footer class="ticket-footer">
+    <div>
+      <strong>Call Centre:</strong> +977-1-4567890, +977-9851112233<br />
+      <span class="muted">Agency support hours: 06:00 AM - 09:00 PM (NPT)</span>
+    </div>
+    <div class="qr-placeholder" data-qr-url="{{qr_code_url}}">
+      QR CODE
+    </div>
+    <div class="website-ref">
+      www.roamingnepal.com
+    </div>
+  </footer>
+</article>
